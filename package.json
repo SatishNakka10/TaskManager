@@ -1,7 +1,7 @@
 {
   "name": "task-manager-app",
   "private": true,
-  "homepage": "https://SatishNakka10.github.io/ReduxToolkitTaskManager",
+"homepage": "https://SatishNakka10.github.io/ReduxToolkitTaskManager",
 
   "version": "0.0.0",
   "type": "module",
