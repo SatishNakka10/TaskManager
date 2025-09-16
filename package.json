@@ -1,18 +1,16 @@
 {
   "name": "task-manager-app",
   "private": true,
-"homepage": "https://SatishNakka10.github.io/ReduxToolkitTaskManager",
-
+  "homepage": "https://SatishNakka10.github.io/TaskManager",
   "version": "0.0.0",
   "type": "module",
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
   "dependencies": {
     "@reduxjs/toolkit": "^2.6.1",
     "@tailwindcss/vite": "^4.1.3",
